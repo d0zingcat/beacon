@@ -19,4 +19,5 @@ import './seed-news';
 import './xai-news';
 import './meta-ai-blog';
 import './meta-ai-developer-blog';
+import './meta-ai-research';
 import './artificial-analysis-changelog';
