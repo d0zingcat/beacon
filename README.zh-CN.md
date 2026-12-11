@@ -39,7 +39,7 @@ curl -X POST "https://beacon.d0zingcat.workers.dev/sources/cursor-changelog/run"
 
 ## 支持的数据源
 
-Beacon 内置 **26 个数据源**。部署后请执行 D1 迁移，以注册 RSS 订阅类源。
+Beacon 内置 **28 个数据源**。部署后请执行 D1 迁移，以注册 RSS 订阅类源。
 
 | ID | 模式 | 抽取器 | 监控内容 |
 |----|------|--------|----------|
@@ -51,6 +51,8 @@ Beacon 内置 **26 个数据源**。部署后请执行 D1 迁移，以注册 RSS
 | `lilianweng-blog` | append | feed | [Lil'Log](https://lilianweng.github.io/) RSS |
 | `anthropic-blog` | append | webpage | [Anthropic News](https://www.anthropic.com/news) |
 | `meta-ai-blog` | append | webpage | [Meta AI Blog](https://ai.meta.com/blog/)（服务端渲染卡片） |
+| `meta-ai-developer-blog` | append | webpage | [Meta AI Developer Blog](https://dev.meta.ai/resources/blog) |
+| `meta-ai-research` | append | webpage | [Meta AI Research](https://research.meta.ai/) |
 | `bedrock-models` | append | webpage | [AWS Bedrock 模型列表](https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards.md) |
 | `bedrock-docs` | append | feed | [AWS Bedrock User Guide 更新](https://docs.aws.amazon.com/bedrock/latest/userguide/) RSS |
 | `hy-news` | append | webpage | [腾讯混元新闻](https://hy.tencent.com/)（JSON API） |
@@ -63,7 +65,7 @@ Beacon 内置 **26 个数据源**。部署后请执行 D1 迁移，以注册 RSS
 | `qwen-blog` | append | webpage | [Qwen 研究博客](https://qwen.ai/research)（阿里通义千问，page-config JSON API） |
 | `gemini-blog` | append | webpage | [Gemini 博客](https://deepmind.google/blog/)（Google DeepMind，服务端渲染卡片） |
 | `microsoft-ai-news` | append | webpage | [Microsoft AI News](https://microsoft.ai/news)（微软 AI 模型与新闻，服务端渲染卡片） |
-| `xai-news` | append | webpage | [xAI News](https://x.ai/blog)（服务端渲染 Next.js 卡片） |
+| `xai-news` | append | webpage | [SpaceX Super Intelligence News](https://spacexsi.com/news)（服务端渲染 Next.js 卡片） |
 | `deepseek-news` | append | webpage | [DeepSeek News](https://api-docs.deepseek.com/zh-cn/news) |
 | `deepseek-updates` | append | webpage | [DeepSeek Updates](https://api-docs.deepseek.com/zh-cn/updates) |
 | `seed-news` | append | webpage | [ByteDance Seed](https://seed.bytedance.com/) |
@@ -72,7 +74,7 @@ Beacon 内置 **26 个数据源**。部署后请执行 D1 迁移，以注册 RSS
 
 | 分类 | 数据源 |
 |------|--------|
-| Changelog 与博客 | `cursor-changelog`、`cursor-blog`、`kiro-changelog`、`openrouter-blog`、`openai-blog`、`lilianweng-blog`、`anthropic-blog`、`meta-ai-blog`、`bedrock-docs`、`hy-news`、`mimo-news`、`bigmodel-news`、`minimax-news`、`kimi-blog`、`longcat-research`、`longcat-changelog`、`qwen-blog`、`gemini-blog`、`microsoft-ai-news`、`xai-news`、`deepseek-news`、`deepseek-updates`、`seed-news`、`artificial-analysis-changelog` |
+| Changelog 与博客 | `cursor-changelog`、`cursor-blog`、`kiro-changelog`、`openrouter-blog`、`openai-blog`、`lilianweng-blog`、`anthropic-blog`、`meta-ai-blog`、`meta-ai-developer-blog`、`meta-ai-research`、`bedrock-docs`、`hy-news`、`mimo-news`、`bigmodel-news`、`minimax-news`、`kimi-blog`、`longcat-research`、`longcat-changelog`、`qwen-blog`、`gemini-blog`、`microsoft-ai-news`、`xai-news`、`deepseek-news`、`deepseek-updates`、`seed-news`、`artificial-analysis-changelog` |
 | 模型目录 | `bedrock-models` |
 | 基础设施 | `dmit-stock` |
 

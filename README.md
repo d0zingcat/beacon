@@ -39,7 +39,7 @@ curl -X POST "https://beacon.d0zingcat.workers.dev/sources/cursor-changelog/run"
 
 ## Supported sources
 
-Beacon ships with **26 built-in sources**. Apply D1 migrations after deploy so RSS feed sources are registered.
+Beacon ships with **28 built-in sources**. Apply D1 migrations after deploy so RSS feed sources are registered.
 
 | ID | Mode | Extractor | Tracks |
 |----|------|-----------|--------|
@@ -51,6 +51,8 @@ Beacon ships with **26 built-in sources**. Apply D1 migrations after deploy so R
 | `lilianweng-blog` | append | feed | [Lil'Log](https://lilianweng.github.io/) RSS |
 | `anthropic-blog` | append | webpage | [Anthropic News](https://www.anthropic.com/news) |
 | `meta-ai-blog` | append | webpage | [Meta AI Blog](https://ai.meta.com/blog/) (server-rendered cards) |
+| `meta-ai-developer-blog` | append | webpage | [Meta AI Developer Blog](https://dev.meta.ai/resources/blog) |
+| `meta-ai-research` | append | webpage | [Meta AI Research](https://research.meta.ai/) |
 | `bedrock-models` | append | webpage | [AWS Bedrock model list](https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards.md) |
 | `bedrock-docs` | append | feed | [AWS Bedrock User Guide updates](https://docs.aws.amazon.com/bedrock/latest/userguide/) RSS |
 | `hy-news` | append | webpage | [Tencent Hy News](https://hy.tencent.com/) (JSON API) |
@@ -63,7 +65,7 @@ Beacon ships with **26 built-in sources**. Apply D1 migrations after deploy so R
 | `qwen-blog` | append | webpage | [Qwen Blog](https://qwen.ai/research) (Alibaba, page-config JSON API) |
 | `gemini-blog` | append | webpage | [Gemini Blog](https://deepmind.google/blog/) (Google DeepMind, server-rendered cards) |
 | `microsoft-ai-news` | append | webpage | [Microsoft AI News](https://microsoft.ai/news) (server-rendered WordPress cards) |
-| `xai-news` | append | webpage | [xAI News](https://x.ai/blog) (server-rendered Next.js cards) |
+| `xai-news` | append | webpage | [SpaceX Super Intelligence News](https://spacexsi.com/news) (server-rendered Next.js cards) |
 | `deepseek-news` | append | webpage | [DeepSeek News](https://api-docs.deepseek.com/zh-cn/news) |
 | `deepseek-updates` | append | webpage | [DeepSeek Updates](https://api-docs.deepseek.com/zh-cn/updates) |
 | `seed-news` | append | webpage | [ByteDance Seed](https://seed.bytedance.com/) |
@@ -72,7 +74,7 @@ Beacon ships with **26 built-in sources**. Apply D1 migrations after deploy so R
 
 | Category | Sources |
 |----------|---------|
-| Changelogs & blogs | `cursor-changelog`, `cursor-blog`, `kiro-changelog`, `openrouter-blog`, `openai-blog`, `lilianweng-blog`, `anthropic-blog`, `meta-ai-blog`, `bedrock-docs`, `hy-news`, `mimo-news`, `bigmodel-news`, `minimax-news`, `kimi-blog`, `longcat-research`, `longcat-changelog`, `qwen-blog`, `gemini-blog`, `microsoft-ai-news`, `xai-news`, `deepseek-news`, `deepseek-updates`, `seed-news`, `artificial-analysis-changelog` |
+| Changelogs & blogs | `cursor-changelog`, `cursor-blog`, `kiro-changelog`, `openrouter-blog`, `openai-blog`, `lilianweng-blog`, `anthropic-blog`, `meta-ai-blog`, `meta-ai-developer-blog`, `meta-ai-research`, `bedrock-docs`, `hy-news`, `mimo-news`, `bigmodel-news`, `minimax-news`, `kimi-blog`, `longcat-research`, `longcat-changelog`, `qwen-blog`, `gemini-blog`, `microsoft-ai-news`, `xai-news`, `deepseek-news`, `deepseek-updates`, `seed-news`, `artificial-analysis-changelog` |
 | Model catalogs | `bedrock-models` |
 | Infrastructure | `dmit-stock` |
 

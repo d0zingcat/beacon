@@ -3,7 +3,8 @@ import { createSource } from '../factory';
 import type { RawItem } from '../types';
 
 const SITE_URL = 'https://x.ai';
-const BLOG_URL = `${SITE_URL}/blog`;
+const NEWS_SITE_URL = 'https://spacexsi.com';
+export const XAI_NEWS_URL = `${NEWS_SITE_URL}/news`;
 const USER_AGENT =
 	'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36';
 
@@ -23,6 +24,14 @@ const USER_AGENT =
 /** A single post card anchor. The capture groups are `slug` and inner `body`. */
 const CARD_RE =
 	/<a\s+class="group\/card[^"]*"[^>]*href="(\/news\/[a-z0-9-]+)"[^>]*>([\s\S]*?)<\/a>/g;
+
+// The current site renders the featured link after its date and heading.
+const FEATURED_RE =
+	/<time\b[^>]*datetime="(\d{4}-\d{2}-\d{2})"[^>]*>[^<]*<\/time>(?:\s|<\/[^>]+>)*<h2\b[^>]*>([\s\S]*?)<\/h2>\s*<div\b[^>]*>\s*<a\b[^>]*data-track="news\.(?:featured|next)"[^>]*href="\/news\/([a-z0-9.-]+)"/gi;
+const ARCHIVE_RE =
+	/<a\b[^>]*data-track="news\.previous"[^>]*href="\/news\/([a-z0-9.-]+)"[^>]*>([\s\S]*?)<\/a>/g;
+const ARCHIVE_DETAILS_RE =
+	/<time\b[^>]*datetime="(\d{4}-\d{2}-\d{2})"[^>]*>[^<]*<\/time>\s*<\/span>\s*<\/span>\s*<span\b[^>]*>([\s\S]*?)<\/span>/i;
 
 /** Publish date, e.g. "Jul 8, 2026". Featured cards show it twice (above and
  *  below the heading) — either occurrence parses identically. */
@@ -94,6 +103,27 @@ export function parseNewsHtml(html: string): RawItem[] {
 	const items: RawItem[] = [];
 	const seen = new Set<string>();
 
+	const addCurrentPost = (slug: string, heading: string, date: string) => {
+		const title = stripHtml(heading);
+		const publishedAt = new Date(`${date}T00:00:00.000Z`);
+		if (seen.has(slug) || !title || Number.isNaN(publishedAt.getTime())) return;
+		seen.add(slug);
+		items.push({
+			externalId: slug,
+			url: `${NEWS_SITE_URL}/news/${slug}`,
+			title,
+			publishedAt: publishedAt.toISOString(),
+		});
+	};
+
+	for (const [, date, heading, slug] of html.matchAll(FEATURED_RE)) {
+		addCurrentPost(slug, heading, date);
+	}
+	for (const [, slug, card] of html.matchAll(ARCHIVE_RE)) {
+		const details = card.match(ARCHIVE_DETAILS_RE);
+		if (details) addCurrentPost(slug, details[2], details[1]);
+	}
+
 	for (const cardMatch of html.matchAll(CARD_RE)) {
 		const slug = cardMatch[1].replace('/news/', '');
 		if (seen.has(slug)) continue;
@@ -118,7 +148,7 @@ export function parseNewsHtml(html: string): RawItem[] {
 }
 
 export async function fetchNews(fetchFn: typeof fetch): Promise<RawItem[]> {
-	const response = await fetchFn(BLOG_URL, {
+	const response = await fetchFn(XAI_NEWS_URL, {
 		headers: {
 			'user-agent': USER_AGENT,
 			accept: 'text/html,application/xhtml+xml',
@@ -137,7 +167,7 @@ createSource(
 		mode: 'append',
 	},
 	createWebpageExtractor({
-		url: BLOG_URL,
+		url: XAI_NEWS_URL,
 		headers: {
 			'user-agent': USER_AGENT,
 			accept: 'text/html,application/xhtml+xml',
