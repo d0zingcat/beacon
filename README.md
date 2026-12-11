@@ -65,7 +65,7 @@ Beacon ships with **28 built-in sources**. Apply D1 migrations after deploy so R
 | `qwen-blog` | append | webpage | [Qwen Blog](https://qwen.ai/research) (Alibaba, page-config JSON API) |
 | `gemini-blog` | append | webpage | [Gemini Blog](https://deepmind.google/blog/) (Google DeepMind, server-rendered cards) |
 | `microsoft-ai-news` | append | webpage | [Microsoft AI News](https://microsoft.ai/news) (server-rendered WordPress cards) |
-| `xai-news` | append | webpage | [xAI News](https://x.ai/blog) (server-rendered Next.js cards) |
+| `xai-news` | append | webpage | [SpaceX Super Intelligence News](https://spacexsi.com/news) (server-rendered Next.js cards) |
 | `deepseek-news` | append | webpage | [DeepSeek News](https://api-docs.deepseek.com/zh-cn/news) |
 | `deepseek-updates` | append | webpage | [DeepSeek Updates](https://api-docs.deepseek.com/zh-cn/updates) |
 | `seed-news` | append | webpage | [ByteDance Seed](https://seed.bytedance.com/) |
