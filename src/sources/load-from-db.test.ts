@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { buildFeedSourceFromRow, createFeedExtractorFromConfig } from './load-from-db';
 import { clearDynamicSources, getSource, listSources, registerDynamicSource } from './registry';
-import { loadFeedSourcesFromDb } from './load-from-db';
+import { ensureSourcesLoaded, loadFeedSourcesFromDb } from './load-from-db';
 import type { Db } from '../db/client';
 
 vi.mock('../db/repo', () => ({
@@ -44,6 +44,18 @@ describe('load-from-db', () => {
 
 		expect(listSources().map((source) => source.id)).toContain('openai-blog');
 		expect(getSource('openai-blog')?.kind).toBe('feed');
+	});
+
+	it('propagates database failures on cold start and preserves the last successful registry', async () => {
+		const rows = vi.mocked(listFeedSourceRows);
+		const failure = new Error('D1 unavailable');
+		rows.mockRejectedValueOnce(failure).mockResolvedValueOnce([OPENAI_ROW]).mockRejectedValueOnce(failure);
+		await expect(ensureSourcesLoaded({} as Env)).rejects.toBe(failure);
+		await ensureSourcesLoaded({} as Env);
+		const source = getSource(OPENAI_ROW.id);
+		expect(source).toBeDefined();
+		await expect(ensureSourcesLoaded({} as Env)).rejects.toBe(failure);
+		expect(getSource(OPENAI_ROW.id)).toBe(source);
 	});
 
 	it('creates extractor with default headers', async () => {
