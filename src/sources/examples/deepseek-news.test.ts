@@ -94,7 +94,7 @@ describe('fetchNewsIndex', () => {
 		const items = await fetchNewsIndex(fetchFn as unknown as typeof fetch);
 
 		expect(fetchFn).toHaveBeenCalledWith(
-			'https://api-docs.deepseek.com/zh-cn/news/news260424',
+			'https://api-docs.deepseek.com/zh-cn/news/news261214/',
 			expect.objectContaining({ headers: expect.objectContaining({ accept: 'text/html' }) }),
 		);
 		expect(items).toHaveLength(4);

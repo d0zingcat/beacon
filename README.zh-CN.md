@@ -66,7 +66,8 @@ Beacon 内置 **28 个数据源**。部署后请执行 D1 迁移，以注册 RSS
 | `gemini-blog` | append | webpage | [Gemini 博客](https://deepmind.google/blog/)（Google DeepMind，服务端渲染卡片） |
 | `microsoft-ai-news` | append | webpage | [Microsoft AI News](https://microsoft.ai/news)（微软 AI 模型与新闻，服务端渲染卡片） |
 | `xai-news` | append | webpage | [SpaceX Super Intelligence News](https://spacexsi.com/news)（服务端渲染 Next.js 卡片） |
-| `deepseek-news` | append | webpage | [DeepSeek News](https://api-docs.deepseek.com/zh-cn/news) |
+| `deepseek-research` | append | webpage | [DeepSeek Blog & Research](https://www.deepseek.com/news/) |
+| `deepseek-news` | append | webpage | [DeepSeek News](https://api-docs.deepseek.com/zh-cn/news/news261214/) |
 | `deepseek-updates` | append | webpage | [DeepSeek Updates](https://api-docs.deepseek.com/zh-cn/updates) |
 | `seed-news` | append | webpage | [ByteDance Seed](https://seed.bytedance.com/) |
 | `artificial-analysis-changelog` | append | webpage | [Artificial Analysis Changelog](https://artificialanalysis.ai/changelog)（服务端渲染时间线） |
@@ -74,7 +75,7 @@ Beacon 内置 **28 个数据源**。部署后请执行 D1 迁移，以注册 RSS
 
 | 分类 | 数据源 |
 |------|--------|
-| Changelog 与博客 | `cursor-changelog`、`cursor-blog`、`kiro-changelog`、`openrouter-blog`、`openai-blog`、`lilianweng-blog`、`anthropic-blog`、`meta-ai-blog`、`meta-ai-developer-blog`、`meta-ai-research`、`bedrock-docs`、`hy-news`、`mimo-news`、`bigmodel-news`、`minimax-news`、`kimi-blog`、`longcat-research`、`longcat-changelog`、`qwen-blog`、`gemini-blog`、`microsoft-ai-news`、`xai-news`、`deepseek-news`、`deepseek-updates`、`seed-news`、`artificial-analysis-changelog` |
+| Changelog 与博客 | `cursor-changelog`、`cursor-blog`、`kiro-changelog`、`openrouter-blog`、`openai-blog`、`lilianweng-blog`、`anthropic-blog`、`meta-ai-blog`、`meta-ai-developer-blog`、`meta-ai-research`、`bedrock-docs`、`hy-news`、`mimo-news`、`bigmodel-news`、`minimax-news`、`kimi-blog`、`longcat-research`、`longcat-changelog`、`qwen-blog`、`gemini-blog`、`microsoft-ai-news`、`xai-news`、`deepseek-research`、`deepseek-news`、`deepseek-updates`、`seed-news`、`artificial-analysis-changelog` |
 | 模型目录 | `bedrock-models` |
 | 基础设施 | `dmit-stock` |
 

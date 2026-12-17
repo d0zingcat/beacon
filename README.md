@@ -66,7 +66,8 @@ Beacon ships with **28 built-in sources**. Apply D1 migrations after deploy so R
 | `gemini-blog` | append | webpage | [Gemini Blog](https://deepmind.google/blog/) (Google DeepMind, server-rendered cards) |
 | `microsoft-ai-news` | append | webpage | [Microsoft AI News](https://microsoft.ai/news) (server-rendered WordPress cards) |
 | `xai-news` | append | webpage | [SpaceX Super Intelligence News](https://spacexsi.com/news) (server-rendered Next.js cards) |
-| `deepseek-news` | append | webpage | [DeepSeek News](https://api-docs.deepseek.com/zh-cn/news) |
+| `deepseek-research` | append | webpage | [DeepSeek Blog & Research](https://www.deepseek.com/news/) |
+| `deepseek-news` | append | webpage | [DeepSeek News](https://api-docs.deepseek.com/zh-cn/news/news261214/) |
 | `deepseek-updates` | append | webpage | [DeepSeek Updates](https://api-docs.deepseek.com/zh-cn/updates) |
 | `seed-news` | append | webpage | [ByteDance Seed](https://seed.bytedance.com/) |
 | `artificial-analysis-changelog` | append | webpage | [Artificial Analysis Changelog](https://artificialanalysis.ai/changelog) (server-rendered timeline) |
@@ -74,7 +75,7 @@ Beacon ships with **28 built-in sources**. Apply D1 migrations after deploy so R
 
 | Category | Sources |
 |----------|---------|
-| Changelogs & blogs | `cursor-changelog`, `cursor-blog`, `kiro-changelog`, `openrouter-blog`, `openai-blog`, `lilianweng-blog`, `anthropic-blog`, `meta-ai-blog`, `meta-ai-developer-blog`, `meta-ai-research`, `bedrock-docs`, `hy-news`, `mimo-news`, `bigmodel-news`, `minimax-news`, `kimi-blog`, `longcat-research`, `longcat-changelog`, `qwen-blog`, `gemini-blog`, `microsoft-ai-news`, `xai-news`, `deepseek-news`, `deepseek-updates`, `seed-news`, `artificial-analysis-changelog` |
+| Changelogs & blogs | `cursor-changelog`, `cursor-blog`, `kiro-changelog`, `openrouter-blog`, `openai-blog`, `lilianweng-blog`, `anthropic-blog`, `meta-ai-blog`, `meta-ai-developer-blog`, `meta-ai-research`, `bedrock-docs`, `hy-news`, `mimo-news`, `bigmodel-news`, `minimax-news`, `kimi-blog`, `longcat-research`, `longcat-changelog`, `qwen-blog`, `gemini-blog`, `microsoft-ai-news`, `xai-news`, `deepseek-research`, `deepseek-news`, `deepseek-updates`, `seed-news`, `artificial-analysis-changelog` |
 | Model catalogs | `bedrock-models` |
 | Infrastructure | `dmit-stock` |
 

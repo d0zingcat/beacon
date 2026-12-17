@@ -13,6 +13,7 @@ import './longcat-research';
 import './longcat-changelog';
 import './gemini-blog';
 import './microsoft-ai-news';
+import './deepseek-research';
 import './deepseek-news';
 import './deepseek-updates';
 import './seed-news';

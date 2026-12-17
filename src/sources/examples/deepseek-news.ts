@@ -10,11 +10,11 @@ const SITE_URL = 'https://api-docs.deepseek.com';
  * Pinning any one article (here the latest) gives us the whole list: each
  * sidebar link is a major launch announcement with a trailing `YYYY/MM/DD`.
  */
-const LATEST_NEWS_URL = `${SITE_URL}/zh-cn/news/news260424`;
+const LATEST_NEWS_URL = `${SITE_URL}/zh-cn/news/news261214/`;
 const USER_AGENT = 'beacon/1.0 (+https://github.com/d0zingcat/beacon)';
 
 /** Sidebar news links, e.g. "...href="/zh-cn/news/news260424">Title 2026/04/24</a>". */
-const NEWS_LINK_RE = /<a [^>]*href="(\/zh-cn\/news\/news(\d+))"[^>]*>([\s\S]*?)<\/a>/g;
+const NEWS_LINK_RE = /<a [^>]*href="(\/zh-cn\/news\/news(\d+))\/?"[^>]*>([\s\S]*?)<\/a>/g;
 
 /** Trailing date baked into each sidebar link text. */
 const TRAILING_DATE_RE = /^(.*?)\s+(\d{4}\/\d{2}\/\d{2})\s*$/;
