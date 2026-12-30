@@ -134,7 +134,7 @@ function pathToSlug(path: string): string | null {
 	return rootMatch[1];
 }
 
-function stripHtml(value: string): string {
+export function stripHtml(value: string): string {
 	return decodeHtml(value.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' '));
 }
 

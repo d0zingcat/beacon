@@ -1,6 +1,7 @@
 import './cursor-changelog';
 import './cursor-blog';
 import './anthropic-blog';
+import './anthropic-research';
 import './bedrock-models';
 import './dmit-stock';
 import './hy-news';
