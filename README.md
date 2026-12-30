@@ -50,6 +50,7 @@ Beacon ships with **26 built-in sources**. Apply D1 migrations after deploy so R
 | `openai-blog` | append | feed | [OpenAI News](https://openai.com/news) RSS |
 | `lilianweng-blog` | append | feed | [Lil'Log](https://lilianweng.github.io/) RSS |
 | `anthropic-blog` | append | webpage | [Anthropic News](https://www.anthropic.com/news) |
+| `anthropic-research` | append | webpage | [Anthropic Research](https://www.anthropic.com/research) |
 | `meta-ai-blog` | append | webpage | [Meta AI Blog](https://ai.meta.com/blog/) (server-rendered cards) |
 | `bedrock-models` | append | webpage | [AWS Bedrock model list](https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards.md) |
 | `bedrock-docs` | append | feed | [AWS Bedrock User Guide updates](https://docs.aws.amazon.com/bedrock/latest/userguide/) RSS |
@@ -72,7 +73,7 @@ Beacon ships with **26 built-in sources**. Apply D1 migrations after deploy so R
 
 | Category | Sources |
 |----------|---------|
-| Changelogs & blogs | `cursor-changelog`, `cursor-blog`, `kiro-changelog`, `openrouter-blog`, `openai-blog`, `lilianweng-blog`, `anthropic-blog`, `meta-ai-blog`, `bedrock-docs`, `hy-news`, `mimo-news`, `bigmodel-news`, `minimax-news`, `kimi-blog`, `longcat-research`, `longcat-changelog`, `qwen-blog`, `gemini-blog`, `microsoft-ai-news`, `xai-news`, `deepseek-news`, `deepseek-updates`, `seed-news`, `artificial-analysis-changelog` |
+| Changelogs & blogs | `cursor-changelog`, `cursor-blog`, `kiro-changelog`, `openrouter-blog`, `openai-blog`, `lilianweng-blog`, `anthropic-blog`, `anthropic-research`, `meta-ai-blog`, `bedrock-docs`, `hy-news`, `mimo-news`, `bigmodel-news`, `minimax-news`, `kimi-blog`, `longcat-research`, `longcat-changelog`, `qwen-blog`, `gemini-blog`, `microsoft-ai-news`, `xai-news`, `deepseek-news`, `deepseek-updates`, `seed-news`, `artificial-analysis-changelog` |
 | Model catalogs | `bedrock-models` |
 | Infrastructure | `dmit-stock` |
 

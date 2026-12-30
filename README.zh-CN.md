@@ -50,6 +50,7 @@ Beacon 内置 **26 个数据源**。部署后请执行 D1 迁移，以注册 RSS
 | `openai-blog` | append | feed | [OpenAI News](https://openai.com/news) RSS |
 | `lilianweng-blog` | append | feed | [Lil'Log](https://lilianweng.github.io/) RSS |
 | `anthropic-blog` | append | webpage | [Anthropic News](https://www.anthropic.com/news) |
+| `anthropic-research` | append | webpage | [Anthropic Research](https://www.anthropic.com/research) |
 | `meta-ai-blog` | append | webpage | [Meta AI Blog](https://ai.meta.com/blog/)（服务端渲染卡片） |
 | `bedrock-models` | append | webpage | [AWS Bedrock 模型列表](https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards.md) |
 | `bedrock-docs` | append | feed | [AWS Bedrock User Guide 更新](https://docs.aws.amazon.com/bedrock/latest/userguide/) RSS |
@@ -72,7 +73,7 @@ Beacon 内置 **26 个数据源**。部署后请执行 D1 迁移，以注册 RSS
 
 | 分类 | 数据源 |
 |------|--------|
-| Changelog 与博客 | `cursor-changelog`、`cursor-blog`、`kiro-changelog`、`openrouter-blog`、`openai-blog`、`lilianweng-blog`、`anthropic-blog`、`meta-ai-blog`、`bedrock-docs`、`hy-news`、`mimo-news`、`bigmodel-news`、`minimax-news`、`kimi-blog`、`longcat-research`、`longcat-changelog`、`qwen-blog`、`gemini-blog`、`microsoft-ai-news`、`xai-news`、`deepseek-news`、`deepseek-updates`、`seed-news`、`artificial-analysis-changelog` |
+| Changelog 与博客 | `cursor-changelog`、`cursor-blog`、`kiro-changelog`、`openrouter-blog`、`openai-blog`、`lilianweng-blog`、`anthropic-blog`、`anthropic-research`、`meta-ai-blog`、`bedrock-docs`、`hy-news`、`mimo-news`、`bigmodel-news`、`minimax-news`、`kimi-blog`、`longcat-research`、`longcat-changelog`、`qwen-blog`、`gemini-blog`、`microsoft-ai-news`、`xai-news`、`deepseek-news`、`deepseek-updates`、`seed-news`、`artificial-analysis-changelog` |
 | 模型目录 | `bedrock-models` |
 | 基础设施 | `dmit-stock` |
 
