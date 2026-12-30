@@ -39,12 +39,9 @@ export function buildFeedSourceFromRow(row: SourceRow): Source | null {
 
 export async function loadFeedSourcesFromDb(db: Db): Promise<void> {
 	const rows = await listFeedSourceRows(db);
+	const sources = rows.map(buildFeedSourceFromRow);
 	clearDynamicSources();
-	for (const row of rows) {
-		if (row.mode !== 'append') {
-			continue;
-		}
-		const source = buildFeedSourceFromRow(row);
+	for (const source of sources) {
 		if (source) {
 			registerDynamicSource(source);
 		}
@@ -56,6 +53,6 @@ export async function ensureSourcesLoaded(env: Env): Promise<void> {
 		await loadFeedSourcesFromDb(createDb(env));
 	} catch (error) {
 		console.error('Failed to load feed sources from DB:', error);
-		clearDynamicSources();
+		throw error;
 	}
 }
